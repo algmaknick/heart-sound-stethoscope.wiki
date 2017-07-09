@@ -6,7 +6,7 @@ This app do not send any personal or non-personal information in any form over n
 If you leave comment in the Google play store of this app, we will be noticed and appreciated.
 
 ## Data processing
-The permission to read microphone is required because that't the essential data that this app required to compute and display the spectrum and spectrogram.
+The permission to read microphone is required because that't the essential data that this app required to compute and display the spectrum and spectrogram of heart sound.
 
 The permission to read and write storage is for saving microphone data (in WAV PCM format) only and is optional. This is provided for convenience of user (e.g. user might want to use another app to process the recorded data). It is user's responsibility to remove the recorded data if they are no longer needed. The files are located at "/Recorder/".
 
